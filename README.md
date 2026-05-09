@@ -5,6 +5,7 @@
 This project demonstrates a **serverless cloud architecture** built on AWS.
 It includes a static portfolio website with a dynamic visitor counter powered by AWS backend services.
 
+Link to the Cloud Portfolio with Visitor Counter: https://dhd6i1v440dva.cloudfront.net/
 ---
 
 ## Architecture
@@ -114,8 +115,7 @@ This project demonstrates:
 ## 👤 Author
 
 **Akpojotor Oghenechovwe Emmanuel**
-
-Link to the aws-cloud-portfolio poject: https://dhd6i1v440dva.cloudfront.net/
+Email: nou224068313@noun.edu.ng
 
 ---
 
